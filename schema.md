@@ -11,6 +11,8 @@
 |`updated_at`         |  datetime  |not null                    |
 * index on `email, unique: true`
 * index on `session_token, unique: true`
+* `has_many` `created_events`, `likes`, `ticketings` (optional)
+* `has_many` (through) `liked_events`, `tickets`, ``ticketed_events
 
 
 ## `events`
@@ -20,12 +22,16 @@
 |`title`              |  string    |not null, indexed             |
 |`body`               |  string    |not null                      |
 |`date_time`          |  datetime  |not null, indexed             |
+|`organizer_id`       |  integer   |not null, indexed, foreign key|
 |`category_id`        |  integer   |not null, indexed, foreign key|
 |`created_at`         |  datetime  |not null                      |
 |`updated_at`         |  datetime  |not null                      |
 * index on `title`
 * index on `date_time`
 * `category_id` references `categories` 
+* `organizer_id` references `users` 
+* `has_many` `likes`, `tickets`
+* `has_many` (through) `ticketings`, `attendees`, `likers`
 
 ## `tickets`
 |    column name    |  datatype  |          details             |
@@ -60,6 +66,7 @@
 |`created_at`       |  datetime  |not null                      |
 |`updated_at`       |  datetime  |not null                      |
 * index on `name, unique: true`   
+* has_many `events`
 
 ## `likes`
 |    column name    |  datatype  |          details             |
