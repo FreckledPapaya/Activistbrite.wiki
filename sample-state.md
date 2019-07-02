@@ -9,6 +9,7 @@
         body: 'Support our local women's crisis center!',
         dateTime: 2019-08-02 18:00:00 PT, 
         categoryId: 3
+        organizerId: 14
         ticketIds: [2,3]
       }
       2: {
@@ -17,6 +18,7 @@
         body: 'Volunteer for the day to help the environment.',
         dateTime: 2020-04-02 18:00:00 PT, 
         categoryId: 2
+        organizerId: 23
         ticketIds: [1]
       }
     }
@@ -51,20 +53,40 @@
       }
     }
     eventLikes: {
-      id: 3
-      eventId: 2
-      likerId: 23
+      3: {
+        id: 3
+        eventId: 2
+        likerId: 23
+      }
     }
     userTickets: {
-      id: 3
-      ticketId: 2
-      buyerId: 23
+      3: {
+        id: 3
+        ticketId: 2
+        buyerId: 23
+      }
     }
     users: {
-      id: 23
-      email:
-      likedEventIds: [1]
-      boughtTicketIds: [3]
+      14: {
+        id: 14
+        fname: 'Tina'
+        lname: 'Fey'
+        email: 'headwriter@30rock.nbc'
+        organizerTitle: 'BossyPants'
+        likedEventIds: [1]
+        organizedEventIds: [1]
+        boughtTicketIds: [3]
+      }
+      23: {
+        id: 23
+        fname: 'Amy'
+        lname: 'Poehler'
+        email: 'parks@pawnee.gov'
+        organizerTitle: ''
+        likedEventIds: [1]
+        organizedEventIds: [2]
+        boughtTicketIds: [3]
+      }
     }
   },
   session: { currentUserId: 33 },
