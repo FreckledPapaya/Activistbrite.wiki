@@ -4,7 +4,10 @@
 |    column name    |  datatype  |          details           |
 |-------------------|------------|----------------------------|
 |`id`                 |  integer   |not null, primary key       |
+|`fname`              |  string    |                            |
+|`lname`              |  string    |                            |
 |`email`              |  string    |not null, indexed, unique   |
+|`organizer_title`    |  string    |                            |
 |`password_digest`    |  string    |not null                    |
 |`session_token`      |  string    |not null, indexed, unique   |
 |`created_at`         |  datetime  |not null                    |
