@@ -11,9 +11,10 @@ The following routes will render components between NavBar and Footer:
 
 * `/`
   * `Splash`
-  * `HomeEventsIndex`
-    * `HomeEventsIndexItem`
+  * `HomeEventIndex`
+    * `HomeEventIndexItem`
   * `CategoriesIndex` 
+  * The `HomeEvents` components will render differently than events indexed elsewhere in the website
 
 * `/login`
   * `SessionForm`
@@ -24,7 +25,7 @@ The following routes will render components between NavBar and Footer:
 * `/users/:userId`
   * `ProfileComponent`
   * `EventIndex`
-    * `EventItem`
+    * `EventIndexItem`
   * There will be two event index components rendered: one for ticketed events, one for liked events
 
 * `/events/:eventId`
@@ -34,5 +35,5 @@ The following routes will render components between NavBar and Footer:
   * `TicketingForm`
 
 * `/categories/:categoryId`
-  * `SearchEventIndex`
-    * `SearchEventItem`
+  * `EventIndex`
+    * `EventIndexItem`
