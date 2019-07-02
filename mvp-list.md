@@ -10,9 +10,9 @@ Actvistbrite, and Eventbrite clone, is a event ticketing site where users can br
 * Users cannot purchase tickets or access bookmarks and tickets without being signed in
  
 ### 3. Events (07/03/2019, 1.5 days)
-* No login required
-* Users can view events index on root page
+* No login required to  view events index on root page
 * Each event item component will link to the event's show page
+* Login required for users to create, update, and delete events
 ### 4. Tickets (07/05/2019, 2 days)
 * Login required
 * Users can create tickets through "purchase" form on event show pages
