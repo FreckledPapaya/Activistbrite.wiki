@@ -14,7 +14,7 @@
 |`updated_at`         |  datetime  |not null                    |
 * index on `email, unique: true`
 * index on `session_token, unique: true`
-* `has_many` `created_events`, `likes`, `ticketings` (optional)
+* `has_many` `organized_events`, `likes`, `ticketings` (optional)
 * `has_many` (through) `liked_events`, `tickets`, ``ticketed_events
 
 
