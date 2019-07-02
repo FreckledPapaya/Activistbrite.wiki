@@ -1,0 +1,71 @@
+#  Database Schema
+
+## `users`
+|    column name    |  datatype  |          details           |
+|-------------------|------------|----------------------------|
+|`id`                 |  integer   |not null, primary key       |
+|`email`              |  string    |not null, indexed, unique   |
+|`password_digest`    |  string    |not null                    |
+|`session_token`      |  string    |not null, indexed, unique   |
+|`created_at`         |  datetime  |not null                    |
+|`updated_at`         |  datetime  |not null                    |
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+
+
+## `events`
+|    column name    |  datatype  |          details             |
+|-------------------|------------|------------------------------|
+|`id`                 |  integer   |not null, primary key         |
+|`title`              |  string    |not null, indexed             |
+|`body`               |  string    |not null                      |
+|`date_time`          |  datetime  |not null, indexed             |
+|`category_id`        |  integer   |not null, indexed, foreign key|
+|`created_at`         |  datetime  |not null                      |
+|`updated_at`         |  datetime  |not null                      |
+* index on `title`
+* index on `date_time`
+* `category_id` references `categories` 
+
+## `tickets`
+|    column name    |  datatype  |          details             |
+|-------------------|------------|------------------------------|
+|`id`                 |  integer   |not null, primary key         |
+|`type`               |  string    |not null                      |
+|`description`        |  string    |not null                      |
+|`price`              |  integer   |not null                      |
+|`num_available`      |  integer   |not null                      |
+|`onsale_date`        |  datetime  |not null                      |
+|`expiry_date`        |  datetime  |not null                      |
+|`event_id`           |  integer   |not null, indexed, foreign key|
+|`created_at`         |  datetime  |not null                      |
+|`updated_at`         |  datetime  |not null                      |
+* index on `event_id`
+* `event_id` references `events`
+
+## `ticketing`
+|    column name    |  datatype  |          details             |
+|-------------------|------------|------------------------------|
+|`id`                 |  integer   |not null, primary key         | 
+|`ticket_id`          |  integer   |not null, indexed, foreign key|
+|`buyer_id`           |  integer   |not null, indexed, foreign key|
+* `ticket_id` references `tickets`
+* `buyer_id` references `users`
+
+## `categories`
+|    column name    |  datatype  |          details             |
+|-------------------|------------|------------------------------|
+|`id`               |  integer   |not null, primary key         |
+|`name`             |  string    |not null, indexed             | 
+|`created_at`       |  datetime  |not null                      |
+|`updated_at`       |  datetime  |not null                      |
+* index on `name, unique: true`   
+
+## `likes`
+|    column name    |  datatype  |          details             |
+|-------------------|------------|------------------------------|
+|`id`               |  integer   |not null, primary key         | 
+|`event_id`         |  integer   |not null, indexed, foreign key|
+|`liker_id`         |  integer   |not null, indexed, foreign key|
+* `event_id` references `events`
+* `liker_id` references `users`
