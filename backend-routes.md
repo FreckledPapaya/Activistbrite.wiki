@@ -13,18 +13,21 @@
 
 ### `events`
 * `GET /api/events` - returns index of all events
-* `GET /api/events/:id` - return event
-* `DELETE /api/events/:id` - deletes specified event
+* `GET /api/events/:id` - returns event
+* `POST /api/events` - creates event
+* `PATCH /api/events/:id` - updates event with edits
+* `DELETE /api/events/:id` - deletes event
 
 ### `ticket`
 * `GET /api/tickets/` - returns index of tickets
-* `DELETE /api/tickets/:id` - deletes specified ticket
+* `POST /api/tickets/` - creates ticket
+* `PATCH /api/tickets/:id` - updates ticket with edits
+* `DELETE /api/tickets/:id` - deletes ticket
 
 ### `ticketings`
 * `GET /api/ticketings`- returns index of ticketings
 * `GET /api/ticketings/:id`- returns ticketing
 * `POST /api/ticketings` - creates ticketing (purchase of ticket)
-* `DELETE /api/ticketings/:id`- removes ticketing (after event occurs)
 
 ### `categories`
 * `GET /api/categories` - returns index of categories
