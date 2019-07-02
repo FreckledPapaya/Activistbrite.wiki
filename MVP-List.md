@@ -1,6 +1,6 @@
-MVP List
-
+# MVP List
 Actvistbrite, and Eventbrite clone, is a event ticketing site where users can browse events and purchase tickets.
+** 
 
 ### 1. Heroku Hosting (07/02/2019, 1 day)
 
