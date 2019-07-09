@@ -24,7 +24,9 @@
 |`id`                 |  integer   |not null, primary key         |
 |`title`              |  string    |not null, indexed             |
 |`body`               |  string    |not null                      |
-|`date_time`          |  datetime  |not null, indexed             |
+|`start_date`         |  datetime  |not null, indexed             |
+|`end_date`           |  datetime  |not null, indexed             |
+|`image_url`          |  datetime  |not null, indexed             |
 |`organizer_id`       |  integer   |not null, indexed, foreign key|
 |`category_id`        |  integer   |not null, indexed, foreign key|
 |`created_at`         |  datetime  |not null                      |
