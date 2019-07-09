@@ -7,7 +7,9 @@
         id: 1,
         title: 'Benefit Concert',
         body: 'Support our local women's crisis center!',
-        dateTime: 2019-08-02 18:00:00 PT, 
+        startDate: 2019-08-02 18:00:00 PT, 
+        endDate: null, 
+        imageUrl: "active_storage/image1.jpg"
         categoryId: 3
         organizerId: 14
         ticketIds: [2,3]
@@ -16,7 +18,9 @@
         id: 2,
         title: 'Tree Planting',
         body: 'Volunteer for the day to help the environment.',
-        dateTime: 2020-04-02 18:00:00 PT, 
+        startDate: 2020-04-02 18:00:00 PT, 
+        endDate: null, 
+        imageUrl: "active_storage/image2.jpg"
         categoryId: 2
         organizerId: 23
         ticketIds: [1]
